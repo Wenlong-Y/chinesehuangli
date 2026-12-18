@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Chinese Lunar Calendar Converter: Lunar to Gregorian and Back, Lunar Birthday (1901–2100) | Huangli 黄历</title>
+<meta name="description" content="Convert a Gregorian date to the Chinese lunar calendar (with the stem-branch year and zodiac sign), or a lunar date to the Gregorian one, and see which day your lunar birthday falls on in each of the next ten years. Beijing time, per the Chinese national standard GB/T 33661, 1901–2100." />
+<link rel="canonical" href="https://chinesehuangli.com/lunar-converter.html" />
+<link rel="alternate" hreflang="en" href="https://chinesehuangli.com/lunar-converter.html" />
+<link rel="alternate" hreflang="zh-Hans" href="https://chinesehuangli.com/zh/lunar-converter.html" />
+<link rel="alternate" hreflang="zh-Hant" href="https://chinesehuangli.com/zh-hant/lunar-converter.html" />
+<link rel="alternate" hreflang="x-default" href="https://chinesehuangli.com/lunar-converter.html" />
+
+<link rel="icon" href="/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="/manifest.webmanifest" />
+<meta name="theme-color" content="#7a1f1f" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="黄历 Huangli" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:title" content="Chinese Lunar Calendar Converter: Lunar to Gregorian and Back, Lunar Birthday (1901–2100) | Huangli 黄历" />
+<meta property="og:description" content="Convert a Gregorian date to the Chinese lunar calendar (with the stem-branch year and zodiac sign), or a lunar date to the Gregorian one, and see which day your lunar birthday falls on in each of the next ten years. Beijing time, per the Chinese national standard GB/T 33661, 1901–2100." />
+<meta property="og:image" content="https://chinesehuangli.com/og.png" />
+<meta property="og:url" content="https://chinesehuangli.com/lunar-converter.html" />
+<link rel="stylesheet" href="/seo.css" />
+<!-- Cloudflare Web Analytics: cookieless, anonymous visit counts --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5a2758e809c7469f9ff2c7b744f20cdd"}'></script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Lunar converter","item":"https://chinesehuangli.com/lunar-converter.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I convert a lunar birthday to the Gregorian calendar?","acceptedAnswer":{"@type":"Answer","text":"Use “Lunar → Gregorian”: pick the lunar year, month and day (tick leap month if you were born in one). It also lists the Gregorian date of the same lunar date for the next ten years."}},{"@type":"Question","name":"When is Chinese New Year 2027?","acceptedAnswer":{"@type":"Answer","text":"Saturday, February 6, 2027."}},{"@type":"Question","name":"Why does the Chinese calendar have leap months?","acceptedAnswer":{"@type":"Answer","text":"Twelve lunar months are about 354 days, some 11 days short of a solar year; a leap month is added about every three years to keep the months in step with the seasons."}}]}</script>
+</head>
+<body>
+<nav class="top"><a class="brand" href="/?lang=en">黄历 Huangli</a><a href="/today.html">Today</a><a href="/month/2026-12.html">This month</a><a href="/good-days/">Good days</a><a href="/year/2026.html">2026</a><a class="lang" href="/zh/lunar-converter.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a class="lang" href="/zh-hant/lunar-converter.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></nav>
+<main>
+
+<h1>Chinese lunar calendar converter</h1>
+<p class="lead">Convert a Gregorian date to the Chinese lunar calendar (with the stem-branch year and zodiac sign), or a lunar date to the Gregorian one, and see which day your lunar birthday falls on in each of the next ten years. Beijing time, per the Chinese national standard GB/T 33661, 1901–2100.</p>
+<div class="box"><h2 style="margin-top:0">Gregorian → lunar</h2>
+<form id="f1"><input type="date" id="sd" min="1901-02-19" max="2100-12-31" required /> <button type="submit">Convert</button></form>
+<p id="o1" aria-live="polite"></p></div>
+<div class="box"><h2 style="margin-top:0">Lunar → Gregorian (lunar birthday)</h2>
+<form id="f2"><label>Lunar year <input type="number" id="ly" min="1901" max="2100" style="width:6em" required /></label>
+<label><select id="lm"><option value="1">Month 1</option><option value="2">Month 2</option><option value="3">Month 3</option><option value="4">Month 4</option><option value="5">Month 5</option><option value="6">Month 6</option><option value="7">Month 7</option><option value="8">Month 8</option><option value="9">Month 9</option><option value="10">Month 10</option><option value="11">Month 11</option><option value="12">Month 12</option></select></label>
+<label><select id="ld"><option value="1">Day 1</option><option value="2">Day 2</option><option value="3">Day 3</option><option value="4">Day 4</option><option value="5">Day 5</option><option value="6">Day 6</option><option value="7">Day 7</option><option value="8">Day 8</option><option value="9">Day 9</option><option value="10">Day 10</option><option value="11">Day 11</option><option value="12">Day 12</option><option value="13">Day 13</option><option value="14">Day 14</option><option value="15">Day 15</option><option value="16">Day 16</option><option value="17">Day 17</option><option value="18">Day 18</option><option value="19">Day 19</option><option value="20">Day 20</option><option value="21">Day 21</option><option value="22">Day 22</option><option value="23">Day 23</option><option value="24">Day 24</option><option value="25">Day 25</option><option value="26">Day 26</option><option value="27">Day 27</option><option value="28">Day 28</option><option value="29">Day 29</option><option value="30">Day 30</option></select></label>
+<label><input type="checkbox" id="ll" /> leap month</label> <button type="submit">Convert</button></form>
+<p class="muted">The lunar year here is the one that starts at Chinese New Year in that Gregorian year.</p>
+<div id="o2" aria-live="polite"></div></div>
+<noscript><p>The converter needs JavaScript; the month tables below work without it.</p></noscript>
+<h2>Lunar year 2026 (丙午, Year of the Horse): months</h2>
+<table><thead><tr><th>Lunar month</th><th>First day (初一)</th><th>Length</th></tr></thead><tbody>
+<tr><td>Month 1 <span class="muted">正月</span></td><td><a href="/day/2026-02-17.html">February 17, 2026</a></td><td>30 days</td></tr>
+<tr><td>Month 2 <span class="muted">二月</span></td><td><a href="/day/2026-03-19.html">March 19, 2026</a></td><td>29 days</td></tr>
+<tr><td>Month 3 <span class="muted">三月</span></td><td><a href="/day/2026-04-17.html">April 17, 2026</a></td><td>30 days</td></tr>
+<tr><td>Month 4 <span class="muted">四月</span></td><td><a href="/day/2026-05-17.html">May 17, 2026</a></td><td>29 days</td></tr>
+<tr><td>Month 5 <span class="muted">五月</span></td><td><a href="/day/2026-06-15.html">June 15, 2026</a></td><td>29 days</td></tr>
+<tr><td>Month 6 <span class="muted">六月</span></td><td><a href="/day/2026-07-14.html">July 14, 2026</a></td><td>30 days</td></tr>
+<tr><td>Month 7 <span class="muted">七月</span></td><td><a href="/day/2026-08-13.html">August 13, 2026</a></td><td>29 days</td></tr>
+<tr><td>Month 8 <span class="muted">八月</span></td><td><a href="/day/2026-09-11.html">September 11, 2026</a></td><td>29 days</td></tr>
+<tr><td>Month 9 <span class="muted">九月</span></td><td><a href="/day/2026-10-10.html">October 10, 2026</a></td><td>30 days</td></tr>
+<tr><td>Month 10 <span class="muted">十月</span></td><td><a href="/day/2026-11-09.html">November 9, 2026</a></td><td>30 days</td></tr>
+<tr><td>Month 11 <span class="muted">冬月</span></td><td><a href="/day/2026-12-09.html">December 9, 2026</a></td><td>30 days</td></tr>
+<tr><td>Month 12 <span class="muted">腊月</span></td><td><a href="/day/2027-01-08.html">January 8, 2027</a></td><td>29 days</td></tr>
+</tbody></table>
+<h2>Lunar year 2027 (丁未, Year of the Goat): months</h2>
+<table><thead><tr><th>Lunar month</th><th>First day (初一)</th><th>Length</th></tr></thead><tbody>
+<tr><td>Month 1 <span class="muted">正月</span></td><td><a href="/day/2027-02-06.html">February 6, 2027</a></td><td>30 days</td></tr>
+<tr><td>Month 2 <span class="muted">二月</span></td><td><a href="/day/2027-03-08.html">March 8, 2027</a></td><td>30 days</td></tr>
+<tr><td>Month 3 <span class="muted">三月</span></td><td><a href="/day/2027-04-07.html">April 7, 2027</a></td><td>29 days</td></tr>
+<tr><td>Month 4 <span class="muted">四月</span></td><td><a href="/day/2027-05-06.html">May 6, 2027</a></td><td>30 days</td></tr>
+<tr><td>Month 5 <span class="muted">五月</span></td><td><a href="/day/2027-06-05.html">June 5, 2027</a></td><td>29 days</td></tr>
+<tr><td>Month 6 <span class="muted">六月</span></td><td><a href="/day/2027-07-04.html">July 4, 2027</a></td><td>29 days</td></tr>
+<tr><td>Month 7 <span class="muted">七月</span></td><td><a href="/day/2027-08-02.html">August 2, 2027</a></td><td>30 days</td></tr>
+<tr><td>Month 8 <span class="muted">八月</span></td><td><a href="/day/2027-09-01.html">September 1, 2027</a></td><td>29 days</td></tr>
+<tr><td>Month 9 <span class="muted">九月</span></td><td><a href="/day/2027-09-30.html">September 30, 2027</a></td><td>29 days</td></tr>
+<tr><td>Month 10 <span class="muted">十月</span></td><td><a href="/day/2027-10-29.html">October 29, 2027</a></td><td>30 days</td></tr>
+<tr><td>Month 11 <span class="muted">冬月</span></td><td><a href="/day/2027-11-28.html">November 28, 2027</a></td><td>30 days</td></tr>
+<tr><td>Month 12 <span class="muted">腊月</span></td><td><a href="/day/2027-12-28.html">December 28, 2027</a></td><td>29 days</td></tr>
+</tbody></table>
+<h2>How the lunar calendar works</h2>
+<p>Each lunar month starts on the day of the new moon (Beijing time), so it has 29 or 30 days. The month containing the winter solstice is the 11th month. When a year has 13 months, the first month without a principal solar term is the leap month and repeats the number of the month before it. This is the rule of the national standard GB/T 33661-2017; new moons and solar terms here are computed astronomically.</p>
+<p>For birthdays: someone born in a leap month usually celebrates in the ordinary month of the same number; when a month has no 30th, the 29th is used.</p>
+<p><a href="/year/2026.html">Chinese calendar 2026: festivals and solar terms</a> · <a href="/28-mansions.html">The 28 lunar mansions</a></p>
+<script>(function(){
+var J0=2415435,Y0=1901,D=[2,5,6,8,11,12,15,16,19,21,23,24,3,4,7,8,10,13,14,17,18,21,23,25,2,5,6,9,10,42,13,14,16,19,21,22,25,3,5,6,9,10,12,15,16,18,21,23,24,3,5,6,9,11,12,14,17,18,21,22,25,2,5,6,9,41,10,13,14,17,18,21,22,25,2,5,6,9,10,13,15,16,19,20,23,24,3,4,6,9,11,12,15,16,19,21,22,25,2,5,36,6,9,10,13,14,17,19,21,22,25,2,5,6,8,11,12,15,16,19,21,23,24,3,4,7,8,10,13,44,14,17,19,20,23,25,3,4,7,8,10,13,14,16,19,21,22,25,3,5,6,9,10,12,15,16,18,21,22,25,3,5,6,9,10,43,12,15,16,18,21,22,25,3,4,7,9,10,13,14,17,18,21,22,24,3,5,6,9,10,13,15,16,19,20,23,24,3,4,36,7,8,11,13,14,17,19,20,23,24,3,4,6,9,10,13,14,17,19,20,23,25,2,5,6,8,11,12,14,47,17,18,21,23,25,2,5,6,8,11,12,14,17,18,21,23,25,3,4,7,8,10,13,14,16,19,20,23,25,3,4,7,9,10,42,13,14,16,19,20,23,25,2,5,7,8,11,12,15,16,18,21,22,25,2,5,7,8,11,13,14,17,18,21,22,24,3,4,7,8,41,11,12,15,17,18,21,22,25,2,4,7,8,11,12,15,17,18,21,23,24,3,4,6,9,10,13,14,17,18,21,23,25,2,5,36,6,9,10,12,15,16,19,21,23,25,2,5,6,8,11,12,14,17,18,21,23,25,2,5,7,8,10,13,44,14,17,18,21,23,24,3,5,6,9,10,13,14,16,19,20,23,24,3,5,7,8,11,12,15,16,18,21,22,25,2,5,7,8,11,43,12,15,16,19,20,22,25,2,5,6,9,11,12,15,16,19,21,22,25,2,4,7,8,11,12,15,17,18,21,23,24,3,4,6,39,8,10,13,15,16,19,21,23,24,3,4,6,9,10,12,15,16,19,21,23,24,3,5,6,8,11,12,14,47,16,19,21,22,25,3,5,6,8,11,12,14,17,18,21,22,25,3,5,6,9,10,13,14,16,19,20,23,24,3,5,6,9,11,12,45,14,16,19,20,23,24,3,4,7,9,10,13,14,17,18,21,22,25,2,5,6,9,10,13,15,16,19,20,23,24,3,4,7,8,41,10,13,14,17,19,20,23,25,2,4,7,8,10,13,14,17,19,21,22,25,3,4,6,9,10,12,15,16,19,21,22,25,3,5,36,6,9,10,12,15,16,19,20,23,25,3,4,7,8,11,12,14,17,18,21,22,25,3,4,7,9,10,13,14,46,17,18,21,22,25,2,5,7,8,11,13,14,16,19,20,23,24,3,4,7,9,10,13,14,17,18,21,22,25,2,5,6,9,10,43,12,15,17,18,21,22,25,2,5,6,8,11,13,14,17,19,20,23,24,3,4,7,8,10,13,14,17,19,20,23,25,2,5,6,39,8,10,13,14,17,18,21,23,25,2,5,6,9,10,12,15,16,19,20,23,25,3,4,7,8,11,12,14,17,48,19,20,23,24,3,5,7,8,11,12,14,17,18,21,22,25,2,5,7,8,11,12,15,16,19,20,23,24,3,4,7,8,11,13,44,15,16,19,20,23,24,3,4,7,8,11,12,15,17,18,21,22,25,2,5,6,8,11,12,15,17,18,21,23,24,3,4,7,8,40,11,12,15,16,19,21,23,24,3,4,7,8,10,13,14,17,18,21,23,25,2,5,6,9,10,12,15,16,18,21,23,24,3,5,7,38,9,10,12,15,16,18,21,23,24,3,5,6,9,11,12,14,17,18,21,22,25,2,5,6,9,11,12,15,46,17,18,21,22,25,2,5,6,9,10,13,15,16,19,20,23,24,3,4,6,9,10,13,15,16,19,21,22,25,2,5,6,8,11,42,13,14,17,19,21,22,25,2,5,6,8,11,12,15,16,19,21,22,25,3,4,7,8,10,13,14,16,19,21,22,25,3,5,6,9,40,10,13,14,16,19,21,22,25,3,5,6,9,10,12,15,16,18,21,22,25,3,5,6,9,10,13,14,17,48,18,21,22,25,3,4,7,9,10,13,14,17,18,21,22,24,3,4,7,9,10,13,15,16,19,20,23,24,3,4,6,9,10,13,45,14,17,19,20,23,24,3,4,6,9,10,13,14,17,19,20,23,25,2,5,6,8,11,12,14,17,19,20,23,25,3,4,7,8,40,11,12,14,17,18,21,23,25,3,4,7,8,10,13,14,16,19,20,23,25,3,4,7,9,10,12,15,16,18,21,52,23,25,2,5,7,8,11,12,15,16,18,21,22,25,2,5,7,8,11,13,14,17,18,21,22,24,3,4,7,8,11,13,44,15,17,18,21,22,24,3,4,7,8,11,12,15,17,18,21,23,24,3,4,6,9,10,13,14,17,18,21,23,25,2,5,6,8,11,42,12,15,16,19,21,23,25,2,5,6,8,11,12,14,17,18,21,23,25,2,5,7,8,10,13,14,16,19,20,23,25,2,5,7,38,9,10,13,14,16,19,20,23,24,3,5,7,8,11,12,15,16,18,21,22,25,2,5,7,8,11,12,15,17,48,18,21,22,25,2,5,6,9,11,12,15,16,19,21,22,24,3,4,7,8,11,12,15,17,18,21,23,24,3,4,6,9,10,42,13,15,16,19,21,22,25,3,4,6,9,10,12,15,16,19,21,23,24,3,5,6,8,11,12,14,17,18,21,23,24,3,5,6,9,40,11,12,14,17,18,21,22,25,3,5,6,9,10,13,14,16,19,20,23,24,3,5,6,9,11,12,15,16,18,21,22,25,2,5,36,7,9,10,13,14,17,18,21,22,25,2,5,6,9,10,13,15,16,19,20,23,24,3,4,7,8,11,12,15,46,17,19,20,23,25,2,4,7,8,10,13,14,17,19,21,22,25,3,4,6,9,10,12,15,16,19,21,22,25,3,5,6,8,11,42,12,15,16,19,20,23,25,3,4,7,8,11,12,14,17,18,21,22,25,3,4,7,9,10,13,14,16,19,20,23,24,3,4,7,9,40,11,12,15,16,19,20,23,24,3,4,7,8,11,13,14,17,18,21,22,25,2,5,6,9,10,13,14,17,19,50,21,22,25,2,5,6,8,11,12,15,17,19,20,23,24,3,4,7,8,10,13,14,17,19,20,23,25,2,5,6,9,10,12,45,14,17,18,21,23,25,2,5,6,9,10,12,15,16,19,20,23,25,3,4,7,8,11,12,14,17,18,20,23,25,2,5,7,9,40,11,12,14,17,18,21,22,25,2,5,7,8,11,12,15,16,19,20,23,24,3,4,7,8,11,13,14,17,18,21,22,25,2,5,36,6,9,11,12,15,17,18,21,22,25,2,5,6,8,11,12,15,17,18,21,23,24,3,4,7,8,10,13,44,15,16,19,21,23,24,3,4,7,8,10,13,14,16,19,21,23,24,3,5,6,9,10,12,15,16,18,21,23,24,3,5,7,8,11,42,12,15,16,18,21,23,24,3,5,6,9,10,13,14,17,18,20,23,25,2,5,6,9,11,12,15,16,19,20,23,24,2,5,7,38,9,10,13,15,16,19,20,23,24,3,4,6,9,10,13,15,16,19,21,22,25,2,5,6,8,11,12,15,16,19,21,23,54,25,2,5,6,8,11,12,15,16,19,21,22,25,3,4,7,8,10,13,14,16,19,21,22,25,3,5,6,9,10,12,45,14,16,19,20,23,25,3,5,6,9,10,12,15,16,18,21,22,25,3,5,6,9,10,13,14,17,18,20,23,24,3,5,6,9,11,42,13,14,17,18,21,22,24,3,4,7,9,10,13,14,17,19,20,23,24,2,5,6,9,10,13,15,16,19,21,22,25,2,5,36,6,9,10,13,14,17,19,20,23,25,2,5,6,8,11,12,14,17,19,20,23,25,3,4,7,8,10,13,14,46,17,18,21,23,25,3,4,7,8,10,13,14,16,19,20,23,25,3,4,7,8,11,12,15,16,18,21,22,25,3,4,7,9,10,43,12,15,16,18,21,22,25,2,5,7,8,11,13,14,17,18,20,23,24,3,4,7,8,11,13,14,17,19,20,23,24,2,5,6,39,8,11,12,15,17,18,21,23,24,3,4,6,9,10,12,15,17,18,21,23,25,2,5,6,8,11,12,14,17,48,19,21,23,25,2,5,6,8,11,12,14,17,18,21,23,25,2,5,7,8,10,13,14,16,19,20,23,25,2,5,7,8,11,12,45,14,16,19,20,23,24,3,5,7,8,11,12,15,16,18,21,22,25,2,5,7,8,11,12,15,17,18,20,23,24,3,4,7,8,41,10,13,15,16,19,21,22,24,3,4,7,8,11,12,15,16,19,21,23,24,3,4,6,9,10,12,15,16,19,21,23,24,3,5,6,38,9,10,12,15,16,19,21,23,24,3,5,6,8,11,12,14,17,18,21,23,24,3,5,6,9,10,13,14,46,17,18,21,22,25,3,5,6,9,10,13,14,16,19,20,23,24,3,5,6,9,11,12,15,16,18,21,22,25,2,5,6,9,11,42,13,14,17,18,21,22,25,2,5,6,9,10,13,15,16,19,20,23,24,3,4,7,8,10,13,15,16,19,21,22,25,2,5,6,9,40,10,13,14,17,19,21,22,25,2,5,6,9,10,12,15,16,19,21,22,25,3,4,7,8,11,12,14,17,48,19,20,23,25,3,4,7,8,11,12,14,17,18,21,22,25,3,4,7,9,10,13,14,16,19,20,23,24,3,4,7,9,10,13,44,15,16,19,20,23,24,3,4,7,8,11,13,14,17,18,21,22,25,2,5,6,9,10,13,14,17,19,20,23,24,3,4,7,8,40,11,12,15,17,19,20,23,24,3,4,7,8,10,13,14,17,19,20,23,25,2,5,6,9,10,12,15,16,19,20,23,25,3,4,7,38,9,10,12,15,16,18,21,23,25,2,5,7,8,11,12,14,17,18,20,23,25,2,5,7,9,10,12,15,46,17,18,20,23,25,2,5,7,8,11,12,15,16,19,20,23,24,3,4,7,8,11,13,14,17,18,21,22,25,2,5,6,8,11,43,12,15,17,18,21,22,25,2,5,6,8,11,12,15,17,18,21,23,24,3,4,7,8,10,13,14,17,18,21,23,25,2,5,6,9,40,10,13,14,16,19,21,23,24,3,5,6,9,10,12,14,17,18,21,23,24,3,5,7,8,11,12,14,17,48,18,21,23,24,3,5,6,9,10,13,14,17,18,20,23,24,3,5,6,9,11,12,15,16,19,20,23,24,2,5,7,8,11,12,45,15,16,19,20,23,24,2,5,6,9,10,13,15,16,19,21,22,25,2,5,6,8,11,12,15,16,19,21,23,24,3,4,7,8,40,11,12,14,17,19,21,22,25,3,4,7,8,10,13,14,16,19,21,22,25,3,5,6,9,10,12,14,17,18,21,22,25,3,5,36,7,9,10,12,15,16,18,21,22,25,3,5,6,9,10,13,14,17,18,20,23,24],ZH=0,LO=2025,HI=2029,P='/day/';
+var S='甲乙丙丁戊己庚辛壬癸',B='子丑寅卯辰巳午未申酉戌亥',AZ='鼠牛虎兔龙蛇马羊猴鸡狗猪',AE=["Rat","Ox","Tiger","Rabbit","Dragon","Snake","Horse","Goat","Monkey","Rooster","Dog","Pig"],MN=["正月","二月","三月","四月","五月","六月","七月","八月","九月","十月","冬月","腊月"],WZ=["星期日","星期一","星期二","星期三","星期四","星期五","星期六"],WE=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],ME=["January","February","March","April","May","June","July","August","September","October","November","December"];
+var M=[],j=J0,y=Y0;for(var i=0;i<D.length;i++){var v=D[i],m=(v>>1)&15,lp=!!(v&32),n=29+(v&1);if(i>0&&m===1&&!lp)y++;M.push({s:j,n:n,m:m,lp:lp,y:y});j+=n;}
+function jdn(Y,Mo,Dd){return Math.floor(Date.UTC(Y,Mo-1,Dd)/864e5)+2440588}
+function ymd(J){var d=new Date((J-2440588)*864e5);return{y:d.getUTCFullYear(),m:d.getUTCMonth()+1,d:d.getUTCDate(),w:d.getUTCDay()}}
+function p2(x){return(x<10?'0':'')+x}
+function dn(d){var a='一二三四五六七八九十';if(d===10)return'初十';if(d===20)return'二十';if(d===30)return'三十';return(d<10?'初':d<20?'十':d<30?'廿':'三')+a[(d-1)%10]}
+function gz(i){i=((i%60)+60)%60;return S[i%10]+B[i%12]}
+function yname(Y){var a=((Y-4)%12+12)%12;return ZH?gz(Y-4)+'年（'+AZ[a]+'年）':Y+' ('+gz(Y-4)+', Year of the '+AE[a]+')'}
+function mname(x){return(x.lp?'闰':'')+MN[x.m-1]}
+function solar(t){return ZH?t.y+'年'+t.m+'月'+t.d+'日 '+WZ[t.w]:WE[t.w]+', '+ME[t.m-1]+' '+t.d+', '+t.y}
+function link(t,txt){return t.y>=LO&&t.y<=HI?'<a href="'+P+t.y+'-'+p2(t.m)+'-'+p2(t.d)+'.html">'+txt+'</a>':txt}
+function find(J){var lo=0,hi=M.length-1;if(J<M[0].s||J>=M[hi].s+M[hi].n)return null;while(lo<hi){var md=(lo+hi+1)>>1;if(M[md].s<=J)lo=md;else hi=md-1}return M[lo]}
+function $(id){return document.getElementById(id)}
+$('f1').onsubmit=function(e){e.preventDefault();var p=$('sd').value.split('-').map(Number);var J=jdn(p[0],p[1],p[2]),x=find(J),o=$('o1');
+if(!x){o.textContent=ZH?'超出范围（1901–2100）。':'Out of range (1901–2100).';return}
+var d=J-x.s+1,t=ymd(J);o.innerHTML=link(t,solar(t))+(ZH?' = 农历'+yname(x.y)+mname(x)+dn(d)+'，'+gz(J+49)+'日':' = lunar '+(x.lp?'leap month ':'month ')+x.m+', day '+d+' ('+mname(x)+dn(d)+') of '+yname(x.y)+'; '+gz(J+49)+' day')};
+$('f2').onsubmit=function(e){e.preventDefault();var Y=+$('ly').value,m=+$('lm').value,lp=$('ll').checked,d=+$('ld').value,o=$('o2'),out=[];
+var x=null;for(var i=0;i<M.length;i++)if(M[i].y===Y&&M[i].m===m&&M[i].lp===lp){x=M[i];break}
+if(!x){o.textContent=ZH?(lp?'该年没有闰'+MN[m-1]+'。':'超出范围（1901–2100）。'):(lp?'That year has no leap month '+m+'.':'Out of range (1901–2100).');return}
+if(d>x.n){o.textContent=ZH?'该月是小月，只有29天。':'That month has only 29 days.';return}
+var t=ymd(x.s+d-1);out.push('<p><strong>'+link(t,solar(t))+'</strong></p>');
+var Y1=Math.max(Y+1,new Date().getFullYear()),rows=[];for(var k=0;k<M.length&&rows.length<10;k++){var z=M[k];if(z.y>=Y1&&z.m===m&&!z.lp){var dd=Math.min(d,z.n),u=ymd(z.s+dd-1);rows.push('<tr><td>'+(ZH?z.y+'年':z.y)+'</td><td>'+link(u,solar(u))+(dd<d?(ZH?'（该年无三十，取廿九）':' (no day 30 that year: day 29)'):'')+'</td></tr>')}}
+if(rows.length)out.push('<p class="muted">'+(ZH?'同一农历日期（如农历生日）在今后十年的公历日期：':'The same lunar date (e.g. a lunar birthday) in the coming ten years:')+'</p><table><tbody>'+rows.join('')+'</tbody></table>');
+o.innerHTML=out.join('')};
+var t0=ymd(jdn(new Date().getFullYear(),new Date().getMonth()+1,new Date().getDate()));$('sd').value=t0.y+'-'+p2(t0.m)+'-'+p2(t0.d);$('ly').value=t0.y;
+})()</script>
+<footer><p>Suitable and avoid activities computed from the imperial <em>Treatise on Harmonizing Times and Distinguishing Directions</em> (协纪辨方书, 1739), for Beijing time. <a href="/?lang=en">Open the Huangli app</a> to see the rule and source behind every item, and to compute for your own time zone, location and activities.</p><p class="muted">For cultural interest and entertainment only; not professional advice of any kind. <a href="/about.html">About</a> · <a href="/modern-activities.html">Modern activities</a> · <a href="/good-days/">Good days</a> · <a href="/lunar-converter.html">Lunar converter</a> · <a href="/28-mansions.html">28 mansions</a> · <a href="/verification.html">Verification</a> · <a href="mailto:contact@chinesehuangli.com">Contact</a></p></footer>
+</main>
+</body>
+</html>
