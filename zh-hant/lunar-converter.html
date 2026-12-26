@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>農曆陽曆轉換：公曆農曆互查、農曆生日查詢（1901–2100） | 黃曆·農民曆</title>
+<meta name="description" content="輸入公曆日期查農曆（干支、生肖），或輸入農曆日期查公曆，並列出農曆生日在今後十年對應的公曆日期。按北京時間、國家標準《農曆的編算和頒行》（GB/T 33661）推算，範圍1901–2100年。" />
+<link rel="canonical" href="https://chinesehuangli.com/zh-hant/lunar-converter.html" />
+<link rel="alternate" hreflang="en" href="https://chinesehuangli.com/lunar-converter.html" />
+<link rel="alternate" hreflang="zh-Hans" href="https://chinesehuangli.com/zh/lunar-converter.html" />
+<link rel="alternate" hreflang="zh-Hant" href="https://chinesehuangli.com/zh-hant/lunar-converter.html" />
+<link rel="alternate" hreflang="x-default" href="https://chinesehuangli.com/lunar-converter.html" />
+
+<link rel="icon" href="/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="/manifest.webmanifest" />
+<meta name="theme-color" content="#7a1f1f" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="黃曆 Huangli" />
+<meta property="og:locale" content="zh_TW" />
+<meta property="og:title" content="農曆陽曆轉換：公曆農曆互查、農曆生日查詢（1901–2100） | 黃曆·農民曆" />
+<meta property="og:description" content="輸入公曆日期查農曆（干支、生肖），或輸入農曆日期查公曆，並列出農曆生日在今後十年對應的公曆日期。按北京時間、國家標準《農曆的編算和頒行》（GB/T 33661）推算，範圍1901–2100年。" />
+<meta property="og:image" content="https://chinesehuangli.com/og.png" />
+<meta property="og:url" content="https://chinesehuangli.com/zh-hant/lunar-converter.html" />
+<link rel="stylesheet" href="/seo.css" />
+<!-- Cloudflare Web Analytics: cookieless, anonymous visit counts --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5a2758e809c7469f9ff2c7b744f20cdd"}'></script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"農曆陽曆轉換","item":"https://chinesehuangli.com/zh-hant/lunar-converter.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"農曆生日怎麼換算成公曆？","acceptedAnswer":{"@type":"Answer","text":"在「農曆轉公曆」中選農曆年、月、日（閏月出生請勾選閏月），即可得到公曆日期，並列出今後十年的農曆生日對應的公曆日期。"}},{"@type":"Question","name":"2027年春節（農曆正月初一）是公曆哪天？","acceptedAnswer":{"@type":"Answer","text":"2027年2月6日，星期六。"}},{"@type":"Question","name":"農曆為什麼有閏月？","acceptedAnswer":{"@type":"Answer","text":"農曆月按月相，一年十二個月約354天，比回歸年少約11天；約每三年加一個閏月，使季節與節氣對齊。"}}]}</script>
+</head>
+<body>
+<nav class="top"><a class="brand" href="/zh-hant/">黃曆 </a><a href="/zh-hant/today.html">今日黃曆</a><a href="/zh-hant/month/2026-12.html">本月</a><a href="/zh-hant/good-days/">吉日查詢</a><a href="/zh-hant/year/2026.html">2026年</a><a href="/?lang=zh-hant">打開應用</a><a class="lang" href="/lunar-converter.html" hreflang="en" lang="en">English</a><a class="lang" href="/zh/lunar-converter.html" hreflang="zh-Hans" lang="zh-Hans">简体</a></nav>
+<main>
+
+<h1>農曆陽曆轉換</h1>
+<p class="lead">輸入公曆日期查農曆（干支、生肖），或輸入農曆日期查公曆，並列出農曆生日在今後十年對應的公曆日期。按北京時間、國家標準《農曆的編算和頒行》（GB/T 33661）推算，範圍1901–2100年。</p>
+<div class="box"><h2 style="margin-top:0">公曆轉農曆</h2>
+<form id="f1"><input type="date" id="sd" min="1901-02-19" max="2100-12-31" required /> <button type="submit">查詢</button></form>
+<p id="o1" aria-live="polite"></p></div>
+<div class="box"><h2 style="margin-top:0">農曆轉公曆（農曆生日查詢）</h2>
+<form id="f2"><label>農曆年 <input type="number" id="ly" min="1901" max="2100" style="width:6em" required /></label>
+<label><select id="lm"><option value="1">正月</option><option value="2">二月</option><option value="3">三月</option><option value="4">四月</option><option value="5">五月</option><option value="6">六月</option><option value="7">七月</option><option value="8">八月</option><option value="9">九月</option><option value="10">十月</option><option value="11">冬月</option><option value="12">臘月</option></select></label>
+<label><select id="ld"><option value="1">初一</option><option value="2">初二</option><option value="3">初三</option><option value="4">初四</option><option value="5">初五</option><option value="6">初六</option><option value="7">初七</option><option value="8">初八</option><option value="9">初九</option><option value="10">初十</option><option value="11">十一</option><option value="12">十二</option><option value="13">十三</option><option value="14">十四</option><option value="15">十五</option><option value="16">十六</option><option value="17">十七</option><option value="18">十八</option><option value="19">十九</option><option value="20">二十</option><option value="21">廿一</option><option value="22">廿二</option><option value="23">廿三</option><option value="24">廿四</option><option value="25">廿五</option><option value="26">廿六</option><option value="27">廿七</option><option value="28">廿八</option><option value="29">廿九</option><option value="30">三十</option></select></label>
+<label><input type="checkbox" id="ll" /> 閏月</label> <button type="submit">查詢</button></form>
+<p class="muted">農曆年指該公曆年春節開始的農曆年。</p>
+<div id="o2" aria-live="polite"></div></div>
+<noscript><p>轉換需要啟用 JavaScript；下方的月份表無需。</p></noscript>
+<h2>農曆丙午年（2026，馬年）月份表</h2>
+<table><thead><tr><th>農曆月</th><th>初一（公曆）</th><th>大小月</th></tr></thead><tbody>
+<tr><td>正月</td><td><a href="/zh-hant/day/2026-02-17.html">2026年2月17日</a></td><td>大月（30天）</td></tr>
+<tr><td>二月</td><td><a href="/zh-hant/day/2026-03-19.html">2026年3月19日</a></td><td>小月（29天）</td></tr>
+<tr><td>三月</td><td><a href="/zh-hant/day/2026-04-17.html">2026年4月17日</a></td><td>大月（30天）</td></tr>
+<tr><td>四月</td><td><a href="/zh-hant/day/2026-05-17.html">2026年5月17日</a></td><td>小月（29天）</td></tr>
+<tr><td>五月</td><td><a href="/zh-hant/day/2026-06-15.html">2026年6月15日</a></td><td>小月（29天）</td></tr>
+<tr><td>六月</td><td><a href="/zh-hant/day/2026-07-14.html">2026年7月14日</a></td><td>大月（30天）</td></tr>
+<tr><td>七月</td><td><a href="/zh-hant/day/2026-08-13.html">2026年8月13日</a></td><td>小月（29天）</td></tr>
+<tr><td>八月</td><td><a href="/zh-hant/day/2026-09-11.html">2026年9月11日</a></td><td>小月（29天）</td></tr>
+<tr><td>九月</td><td><a href="/zh-hant/day/2026-10-10.html">2026年10月10日</a></td><td>大月（30天）</td></tr>
+<tr><td>十月</td><td><a href="/zh-hant/day/2026-11-09.html">2026年11月9日</a></td><td>大月（30天）</td></tr>
+<tr><td>冬月</td><td><a href="/zh-hant/day/2026-12-09.html">2026年12月9日</a></td><td>大月（30天）</td></tr>
+<tr><td>臘月</td><td><a href="/zh-hant/day/2027-01-08.html">2027年1月8日</a></td><td>小月（29天）</td></tr>
+</tbody></table>
+<h2>農曆丁未年（2027，羊年）月份表</h2>
+<table><thead><tr><th>農曆月</th><th>初一（公曆）</th><th>大小月</th></tr></thead><tbody>
+<tr><td>正月</td><td><a href="/zh-hant/day/2027-02-06.html">2027年2月6日</a></td><td>大月（30天）</td></tr>
+<tr><td>二月</td><td><a href="/zh-hant/day/2027-03-08.html">2027年3月8日</a></td><td>大月（30天）</td></tr>
+<tr><td>三月</td><td><a href="/zh-hant/day/2027-04-07.html">2027年4月7日</a></td><td>小月（29天）</td></tr>
+<tr><td>四月</td><td><a href="/zh-hant/day/2027-05-06.html">2027年5月6日</a></td><td>大月（30天）</td></tr>
+<tr><td>五月</td><td><a href="/zh-hant/day/2027-06-05.html">2027年6月5日</a></td><td>小月（29天）</td></tr>
+<tr><td>六月</td><td><a href="/zh-hant/day/2027-07-04.html">2027年7月4日</a></td><td>小月（29天）</td></tr>
+<tr><td>七月</td><td><a href="/zh-hant/day/2027-08-02.html">2027年8月2日</a></td><td>大月（30天）</td></tr>
+<tr><td>八月</td><td><a href="/zh-hant/day/2027-09-01.html">2027年9月1日</a></td><td>小月（29天）</td></tr>
+<tr><td>九月</td><td><a href="/zh-hant/day/2027-09-30.html">2027年9月30日</a></td><td>小月（29天）</td></tr>
+<tr><td>十月</td><td><a href="/zh-hant/day/2027-10-29.html">2027年10月29日</a></td><td>大月（30天）</td></tr>
+<tr><td>冬月</td><td><a href="/zh-hant/day/2027-11-28.html">2027年11月28日</a></td><td>大月（30天）</td></tr>
+<tr><td>臘月</td><td><a href="/zh-hant/day/2027-12-28.html">2027年12月28日</a></td><td>小月（29天）</td></tr>
+</tbody></table>
+<h2>農曆是怎麼排的</h2>
+<p>農曆每月以朔日（新月，北京時間）為初一，所以有大月30天、小月29天。含冬至的月為十一月。兩個十一月之間若有十三個月，其中第一個不含中氣的月為閏月，月名重複前一月。這是國家標準《農曆的編算和頒行》（GB/T 33661-2017）的規則；本站的朔與節氣按天文計算。</p>
+<p>農曆生日：閏月出生的人，一般在當年同名的正常月份過生日；若當月沒有三十，則取廿九。</p>
+<p><a href="/zh-hant/year/2026.html">2026年黃曆：傳統節日與二十四節氣</a> · <a href="/zh-hant/28-mansions.html">二十八星宿</a></p>
+<script>(function(){
+var J0=2415435,Y0=1901,D=[2,5,6,8,11,12,15,16,19,21,23,24,3,4,7,8,10,13,14,17,18,21,23,25,2,5,6,9,10,42,13,14,16,19,21,22,25,3,5,6,9,10,12,15,16,18,21,23,24,3,5,6,9,11,12,14,17,18,21,22,25,2,5,6,9,41,10,13,14,17,18,21,22,25,2,5,6,9,10,13,15,16,19,20,23,24,3,4,6,9,11,12,15,16,19,21,22,25,2,5,36,6,9,10,13,14,17,19,21,22,25,2,5,6,8,11,12,15,16,19,21,23,24,3,4,7,8,10,13,44,14,17,19,20,23,25,3,4,7,8,10,13,14,16,19,21,22,25,3,5,6,9,10,12,15,16,18,21,22,25,3,5,6,9,10,43,12,15,16,18,21,22,25,3,4,7,9,10,13,14,17,18,21,22,24,3,5,6,9,10,13,15,16,19,20,23,24,3,4,36,7,8,11,13,14,17,19,20,23,24,3,4,6,9,10,13,14,17,19,20,23,25,2,5,6,8,11,12,14,47,17,18,21,23,25,2,5,6,8,11,12,14,17,18,21,23,25,3,4,7,8,10,13,14,16,19,20,23,25,3,4,7,9,10,42,13,14,16,19,20,23,25,2,5,7,8,11,12,15,16,18,21,22,25,2,5,7,8,11,13,14,17,18,21,22,24,3,4,7,8,41,11,12,15,17,18,21,22,25,2,4,7,8,11,12,15,17,18,21,23,24,3,4,6,9,10,13,14,17,18,21,23,25,2,5,36,6,9,10,12,15,16,19,21,23,25,2,5,6,8,11,12,14,17,18,21,23,25,2,5,7,8,10,13,44,14,17,18,21,23,24,3,5,6,9,10,13,14,16,19,20,23,24,3,5,7,8,11,12,15,16,18,21,22,25,2,5,7,8,11,43,12,15,16,19,20,22,25,2,5,6,9,11,12,15,16,19,21,22,25,2,4,7,8,11,12,15,17,18,21,23,24,3,4,6,39,8,10,13,15,16,19,21,23,24,3,4,6,9,10,12,15,16,19,21,23,24,3,5,6,8,11,12,14,47,16,19,21,22,25,3,5,6,8,11,12,14,17,18,21,22,25,3,5,6,9,10,13,14,16,19,20,23,24,3,5,6,9,11,12,45,14,16,19,20,23,24,3,4,7,9,10,13,14,17,18,21,22,25,2,5,6,9,10,13,15,16,19,20,23,24,3,4,7,8,41,10,13,14,17,19,20,23,25,2,4,7,8,10,13,14,17,19,21,22,25,3,4,6,9,10,12,15,16,19,21,22,25,3,5,36,6,9,10,12,15,16,19,20,23,25,3,4,7,8,11,12,14,17,18,21,22,25,3,4,7,9,10,13,14,46,17,18,21,22,25,2,5,7,8,11,13,14,16,19,20,23,24,3,4,7,9,10,13,14,17,18,21,22,25,2,5,6,9,10,43,12,15,17,18,21,22,25,2,5,6,8,11,13,14,17,19,20,23,24,3,4,7,8,10,13,14,17,19,20,23,25,2,5,6,39,8,10,13,14,17,18,21,23,25,2,5,6,9,10,12,15,16,19,20,23,25,3,4,7,8,11,12,14,17,48,19,20,23,24,3,5,7,8,11,12,14,17,18,21,22,25,2,5,7,8,11,12,15,16,19,20,23,24,3,4,7,8,11,13,44,15,16,19,20,23,24,3,4,7,8,11,12,15,17,18,21,22,25,2,5,6,8,11,12,15,17,18,21,23,24,3,4,7,8,40,11,12,15,16,19,21,23,24,3,4,7,8,10,13,14,17,18,21,23,25,2,5,6,9,10,12,15,16,18,21,23,24,3,5,7,38,9,10,12,15,16,18,21,23,24,3,5,6,9,11,12,14,17,18,21,22,25,2,5,6,9,11,12,15,46,17,18,21,22,25,2,5,6,9,10,13,15,16,19,20,23,24,3,4,6,9,10,13,15,16,19,21,22,25,2,5,6,8,11,42,13,14,17,19,21,22,25,2,5,6,8,11,12,15,16,19,21,22,25,3,4,7,8,10,13,14,16,19,21,22,25,3,5,6,9,40,10,13,14,16,19,21,22,25,3,5,6,9,10,12,15,16,18,21,22,25,3,5,6,9,10,13,14,17,48,18,21,22,25,3,4,7,9,10,13,14,17,18,21,22,24,3,4,7,9,10,13,15,16,19,20,23,24,3,4,6,9,10,13,45,14,17,19,20,23,24,3,4,6,9,10,13,14,17,19,20,23,25,2,5,6,8,11,12,14,17,19,20,23,25,3,4,7,8,40,11,12,14,17,18,21,23,25,3,4,7,8,10,13,14,16,19,20,23,25,3,4,7,9,10,12,15,16,18,21,52,23,25,2,5,7,8,11,12,15,16,18,21,22,25,2,5,7,8,11,13,14,17,18,21,22,24,3,4,7,8,11,13,44,15,17,18,21,22,24,3,4,7,8,11,12,15,17,18,21,23,24,3,4,6,9,10,13,14,17,18,21,23,25,2,5,6,8,11,42,12,15,16,19,21,23,25,2,5,6,8,11,12,14,17,18,21,23,25,2,5,7,8,10,13,14,16,19,20,23,25,2,5,7,38,9,10,13,14,16,19,20,23,24,3,5,7,8,11,12,15,16,18,21,22,25,2,5,7,8,11,12,15,17,48,18,21,22,25,2,5,6,9,11,12,15,16,19,21,22,24,3,4,7,8,11,12,15,17,18,21,23,24,3,4,6,9,10,42,13,15,16,19,21,22,25,3,4,6,9,10,12,15,16,19,21,23,24,3,5,6,8,11,12,14,17,18,21,23,24,3,5,6,9,40,11,12,14,17,18,21,22,25,3,5,6,9,10,13,14,16,19,20,23,24,3,5,6,9,11,12,15,16,18,21,22,25,2,5,36,7,9,10,13,14,17,18,21,22,25,2,5,6,9,10,13,15,16,19,20,23,24,3,4,7,8,11,12,15,46,17,19,20,23,25,2,4,7,8,10,13,14,17,19,21,22,25,3,4,6,9,10,12,15,16,19,21,22,25,3,5,6,8,11,42,12,15,16,19,20,23,25,3,4,7,8,11,12,14,17,18,21,22,25,3,4,7,9,10,13,14,16,19,20,23,24,3,4,7,9,40,11,12,15,16,19,20,23,24,3,4,7,8,11,13,14,17,18,21,22,25,2,5,6,9,10,13,14,17,19,50,21,22,25,2,5,6,8,11,12,15,17,19,20,23,24,3,4,7,8,10,13,14,17,19,20,23,25,2,5,6,9,10,12,45,14,17,18,21,23,25,2,5,6,9,10,12,15,16,19,20,23,25,3,4,7,8,11,12,14,17,18,20,23,25,2,5,7,9,40,11,12,14,17,18,21,22,25,2,5,7,8,11,12,15,16,19,20,23,24,3,4,7,8,11,13,14,17,18,21,22,25,2,5,36,6,9,11,12,15,17,18,21,22,25,2,5,6,8,11,12,15,17,18,21,23,24,3,4,7,8,10,13,44,15,16,19,21,23,24,3,4,7,8,10,13,14,16,19,21,23,24,3,5,6,9,10,12,15,16,18,21,23,24,3,5,7,8,11,42,12,15,16,18,21,23,24,3,5,6,9,10,13,14,17,18,20,23,25,2,5,6,9,11,12,15,16,19,20,23,24,2,5,7,38,9,10,13,15,16,19,20,23,24,3,4,6,9,10,13,15,16,19,21,22,25,2,5,6,8,11,12,15,16,19,21,23,54,25,2,5,6,8,11,12,15,16,19,21,22,25,3,4,7,8,10,13,14,16,19,21,22,25,3,5,6,9,10,12,45,14,16,19,20,23,25,3,5,6,9,10,12,15,16,18,21,22,25,3,5,6,9,10,13,14,17,18,20,23,24,3,5,6,9,11,42,13,14,17,18,21,22,24,3,4,7,9,10,13,14,17,19,20,23,24,2,5,6,9,10,13,15,16,19,21,22,25,2,5,36,6,9,10,13,14,17,19,20,23,25,2,5,6,8,11,12,14,17,19,20,23,25,3,4,7,8,10,13,14,46,17,18,21,23,25,3,4,7,8,10,13,14,16,19,20,23,25,3,4,7,8,11,12,15,16,18,21,22,25,3,4,7,9,10,43,12,15,16,18,21,22,25,2,5,7,8,11,13,14,17,18,20,23,24,3,4,7,8,11,13,14,17,19,20,23,24,2,5,6,39,8,11,12,15,17,18,21,23,24,3,4,6,9,10,12,15,17,18,21,23,25,2,5,6,8,11,12,14,17,48,19,21,23,25,2,5,6,8,11,12,14,17,18,21,23,25,2,5,7,8,10,13,14,16,19,20,23,25,2,5,7,8,11,12,45,14,16,19,20,23,24,3,5,7,8,11,12,15,16,18,21,22,25,2,5,7,8,11,12,15,17,18,20,23,24,3,4,7,8,41,10,13,15,16,19,21,22,24,3,4,7,8,11,12,15,16,19,21,23,24,3,4,6,9,10,12,15,16,19,21,23,24,3,5,6,38,9,10,12,15,16,19,21,23,24,3,5,6,8,11,12,14,17,18,21,23,24,3,5,6,9,10,13,14,46,17,18,21,22,25,3,5,6,9,10,13,14,16,19,20,23,24,3,5,6,9,11,12,15,16,18,21,22,25,2,5,6,9,11,42,13,14,17,18,21,22,25,2,5,6,9,10,13,15,16,19,20,23,24,3,4,7,8,10,13,15,16,19,21,22,25,2,5,6,9,40,10,13,14,17,19,21,22,25,2,5,6,9,10,12,15,16,19,21,22,25,3,4,7,8,11,12,14,17,48,19,20,23,25,3,4,7,8,11,12,14,17,18,21,22,25,3,4,7,9,10,13,14,16,19,20,23,24,3,4,7,9,10,13,44,15,16,19,20,23,24,3,4,7,8,11,13,14,17,18,21,22,25,2,5,6,9,10,13,14,17,19,20,23,24,3,4,7,8,40,11,12,15,17,19,20,23,24,3,4,7,8,10,13,14,17,19,20,23,25,2,5,6,9,10,12,15,16,19,20,23,25,3,4,7,38,9,10,12,15,16,18,21,23,25,2,5,7,8,11,12,14,17,18,20,23,25,2,5,7,9,10,12,15,46,17,18,20,23,25,2,5,7,8,11,12,15,16,19,20,23,24,3,4,7,8,11,13,14,17,18,21,22,25,2,5,6,8,11,43,12,15,17,18,21,22,25,2,5,6,8,11,12,15,17,18,21,23,24,3,4,7,8,10,13,14,17,18,21,23,25,2,5,6,9,40,10,13,14,16,19,21,23,24,3,5,6,9,10,12,14,17,18,21,23,24,3,5,7,8,11,12,14,17,48,18,21,23,24,3,5,6,9,10,13,14,17,18,20,23,24,3,5,6,9,11,12,15,16,19,20,23,24,2,5,7,8,11,12,45,15,16,19,20,23,24,2,5,6,9,10,13,15,16,19,21,22,25,2,5,6,8,11,12,15,16,19,21,23,24,3,4,7,8,40,11,12,14,17,19,21,22,25,3,4,7,8,10,13,14,16,19,21,22,25,3,5,6,9,10,12,14,17,18,21,22,25,3,5,36,7,9,10,12,15,16,18,21,22,25,3,5,6,9,10,13,14,17,18,20,23,24],ZH=1,LO=2025,HI=2029,P='/zh-hant/day/';
+var S='甲乙丙丁戊己庚辛壬癸',B='子丑寅卯辰巳午未申酉戌亥',AZ='鼠牛虎兔龍蛇馬羊猴雞狗豬',AE=["Rat","Ox","Tiger","Rabbit","Dragon","Snake","Horse","Goat","Monkey","Rooster","Dog","Pig"],MN=["正月","二月","三月","四月","五月","六月","七月","八月","九月","十月","冬月","臘月"],WZ=["星期日","星期一","星期二","星期三","星期四","星期五","星期六"],WE=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],ME=["January","February","March","April","May","June","July","August","September","October","November","December"];
+var M=[],j=J0,y=Y0;for(var i=0;i<D.length;i++){var v=D[i],m=(v>>1)&15,lp=!!(v&32),n=29+(v&1);if(i>0&&m===1&&!lp)y++;M.push({s:j,n:n,m:m,lp:lp,y:y});j+=n;}
+function jdn(Y,Mo,Dd){return Math.floor(Date.UTC(Y,Mo-1,Dd)/864e5)+2440588}
+function ymd(J){var d=new Date((J-2440588)*864e5);return{y:d.getUTCFullYear(),m:d.getUTCMonth()+1,d:d.getUTCDate(),w:d.getUTCDay()}}
+function p2(x){return(x<10?'0':'')+x}
+function dn(d){var a='一二三四五六七八九十';if(d===10)return'初十';if(d===20)return'二十';if(d===30)return'三十';return(d<10?'初':d<20?'十':d<30?'廿':'三')+a[(d-1)%10]}
+function gz(i){i=((i%60)+60)%60;return S[i%10]+B[i%12]}
+function yname(Y){var a=((Y-4)%12+12)%12;return ZH?gz(Y-4)+'年（'+AZ[a]+'年）':Y+' ('+gz(Y-4)+', Year of the '+AE[a]+')'}
+function mname(x){return(x.lp?'閏':'')+MN[x.m-1]}
+function solar(t){return ZH?t.y+'年'+t.m+'月'+t.d+'日 '+WZ[t.w]:WE[t.w]+', '+ME[t.m-1]+' '+t.d+', '+t.y}
+function link(t,txt){return t.y>=LO&&t.y<=HI?'<a href="'+P+t.y+'-'+p2(t.m)+'-'+p2(t.d)+'.html">'+txt+'</a>':txt}
+function find(J){var lo=0,hi=M.length-1;if(J<M[0].s||J>=M[hi].s+M[hi].n)return null;while(lo<hi){var md=(lo+hi+1)>>1;if(M[md].s<=J)lo=md;else hi=md-1}return M[lo]}
+function $(id){return document.getElementById(id)}
+$('f1').onsubmit=function(e){e.preventDefault();var p=$('sd').value.split('-').map(Number);var J=jdn(p[0],p[1],p[2]),x=find(J),o=$('o1');
+if(!x){o.textContent=ZH?'超出範圍（1901–2100）。':'Out of range (1901–2100).';return}
+var d=J-x.s+1,t=ymd(J);o.innerHTML=link(t,solar(t))+(ZH?' = 農曆'+yname(x.y)+mname(x)+dn(d)+'，'+gz(J+49)+'日':' = lunar '+(x.lp?'leap month ':'month ')+x.m+', day '+d+' ('+mname(x)+dn(d)+') of '+yname(x.y)+'; '+gz(J+49)+' day')};
+$('f2').onsubmit=function(e){e.preventDefault();var Y=+$('ly').value,m=+$('lm').value,lp=$('ll').checked,d=+$('ld').value,o=$('o2'),out=[];
+var x=null;for(var i=0;i<M.length;i++)if(M[i].y===Y&&M[i].m===m&&M[i].lp===lp){x=M[i];break}
+if(!x){o.textContent=ZH?(lp?'該年沒有閏'+MN[m-1]+'。':'超出範圍（1901–2100）。'):(lp?'That year has no leap month '+m+'.':'Out of range (1901–2100).');return}
+if(d>x.n){o.textContent=ZH?'該月是小月，只有29天。':'That month has only 29 days.';return}
+var t=ymd(x.s+d-1);out.push('<p><strong>'+link(t,solar(t))+'</strong></p>');
+var Y1=Math.max(Y+1,new Date().getFullYear()),rows=[];for(var k=0;k<M.length&&rows.length<10;k++){var z=M[k];if(z.y>=Y1&&z.m===m&&!z.lp){var dd=Math.min(d,z.n),u=ymd(z.s+dd-1);rows.push('<tr><td>'+(ZH?z.y+'年':z.y)+'</td><td>'+link(u,solar(u))+(dd<d?(ZH?'（該年無三十，取廿九）':' (no day 30 that year: day 29)'):'')+'</td></tr>')}}
+if(rows.length)out.push('<p class="muted">'+(ZH?'同一農曆日期（如農曆生日）在今後十年的公曆日期：':'The same lunar date (e.g. a lunar birthday) in the coming ten years:')+'</p><table><tbody>'+rows.join('')+'</tbody></table>');
+o.innerHTML=out.join('')};
+var t0=ymd(jdn(new Date().getFullYear(),new Date().getMonth()+1,new Date().getDate()));$('sd').value=t0.y+'-'+p2(t0.m)+'-'+p2(t0.d);$('ly').value=t0.y;
+})()</script>
+<footer><p>宜忌依《欽定協紀辨方書》（1739）推算，按北京時間。打開<a href="/?lang=zh-hant">黃曆應用</a>，可查看每一條的規則與出處，並按你的時區、位置和自訂事項計算。</p><p class="muted">僅供文化參考與娛樂，不構成任何專業建議。<a href="/zh-hant/">黃曆首頁</a> · <a href="/zh-hant/about.html">關於黃曆</a> · <a href="/zh-hant/modern-activities.html">現代事項說明</a> · <a href="/zh-hant/good-days/">吉日查詢</a> · <a href="/zh-hant/lunar-converter.html">農曆陽曆轉換</a> · <a href="/zh-hant/28-mansions.html">二十八星宿</a> · <a href="/zh-hant/verification.html">原書校驗</a> · <a href="mailto:contact@chinesehuangli.com">聯繫我們</a></p></footer>
+</main>
+</body>
+</html>
